@@ -1,0 +1,18 @@
+{
+  "test_accuracy": 75.17,
+  "per_class_accuracy": {
+    "airplane": 77.8,
+    "automobile": 89.2,
+    "bird": 60.7,
+    "cat": 54.6,
+    "deer": 67.4,
+    "dog": 68.5,
+    "frog": 80.7,
+    "horse": 80.7,
+    "ship": 85.5,
+    "truck": 86.6
+  },
+  "train_size": 50000,
+  "test_size": 10000,
+  "epochs": 8
+}
